@@ -1,5 +1,3 @@
-# Privacy Policy
-
 **Anticator** is a 2FA authenticator app. Here's the short version: **I don't collect anything**.
 
 ## What data does Anticator collect?
